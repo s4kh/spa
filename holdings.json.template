@@ -1,0 +1,16 @@
+{
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "shares": 10
+    },
+    {
+      "ticker": "MSFT",
+      "shares": 5
+    },
+    {
+      "ticker": "GOOGL",
+      "shares": 3
+    }
+  ]
+}
